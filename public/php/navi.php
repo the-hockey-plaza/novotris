@@ -1,7 +1,7 @@
 <?php
 // Sichere Domain-Ermittlung
 $nov_domain = "https://" . ($_SERVER['SERVER_NAME'] ?? 'localhost');
-$nov_path = dirname($_SERVER['PHP_SELF'] ?? '');
+$nov_path = dirname($_SERVER['SCRIPT_NAME'] ?? '');
 $nov_url = $nov_domain . $nov_path . '/';
 
 // Array mit allen Seiten für DRY-Prinzip
@@ -13,6 +13,7 @@ $nav_pages = [
   'news' => 'news.php',
   'alternatives' => 'alternatives.php',
   'bonanza' => 'bonanza.php',
+  'impressum' => 'impressum.php',
 ];
 
 // Dynamisch alle URLs erstellen

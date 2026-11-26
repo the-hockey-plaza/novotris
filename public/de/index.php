@@ -87,7 +87,7 @@
 						</td>
 						<td width="40%">
 							<p style="margin-top: 10" align="center">
-								<a href="news.php" data-tooltip="Aktuelle Updates, Changelog und interessante Tetris-Fakten.">
+								<a href="<?= $nov_url_news ?>" data-tooltip="Aktuelle Updates, Changelog und interessante Tetris-Fakten.">
 									<picture>
 										<source srcset="../images/newspaper.webp" type="image/webp"><img
 											src="../images/newspaper.jpg" width="140"
@@ -102,7 +102,7 @@
 					<tr>
 						<td width="40%">
 							<p style="margin-top: 25" align="center">
-								<a href="alternatives.php" data-tooltip="Vergleiche weitere kostenlose Tetris-Varianten im Browser.">
+								<a href="<?= $nov_url_alternatives ?>" data-tooltip="Vergleiche weitere kostenlose Tetris-Varianten im Browser.">
 									<picture>
 										<source srcset="../images/running.webp" type="image/webp"><img
 											src="../images/running.jpg" width="140"
@@ -136,7 +136,7 @@
 						</td>
 						<td width="40%">
 							<p style="margin-top: 10" align="center">
-								<a href="bonanza.php" data-tooltip="Kuratierte Links, Stories und Wissenswertes rund um Tetris.">
+								<a href="<?= $nov_url_bonanza ?>" data-tooltip="Kuratierte Links, Stories und Wissenswertes rund um Tetris.">
 									<picture>
 										<source srcset="../images/globe.webp" type="image/webp"><img
 											src="../images/globe.jpg" width="140"

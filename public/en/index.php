@@ -80,7 +80,7 @@
 							<p
 								style="margin-top: 10; padding-left: 28px;">
 								If you are interested in the history of Novotris or simply want
-								to read interesting facts about Tetris, <a href="news.php">this</a>
+								to read interesting facts about Tetris, <a href="<?= $nov_url_news ?>">this</a>
 								is the right place.
 							</p>
 						</td>
@@ -127,7 +127,7 @@
 						<td width="60%">
 							<p
 								style="margin-top: 10; padding-left: 28px;">
-								<a href="bonanza.php">Here</a> you will find a large selection of
+								<a href="<?= $nov_url_bonanza ?>">Here</a> you will find a large selection of
 								articles about Tetris, which will probably amaze you. One
 								hardly guess who has already dealt with it and who has
 								illuminated the different aspects of this classic game.

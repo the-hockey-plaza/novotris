@@ -175,7 +175,7 @@
 			</p>
 			<p>
 				With a free <strong>account</strong> your highscore is saved and added to
-				the <a href="ranking.php">leaderboard</a> – compete with other players.
+				the <a href="<?= $nov_url_ranking ?>">leaderboard</a> – compete with other players.
 				Without signing in the game works just the same; your score is only stored
 				locally.
 			</p>

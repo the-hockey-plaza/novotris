@@ -159,7 +159,7 @@
 			</p>
 			<p>
 				Mit einer kostenlosen <strong>Registrierung</strong> wird dein Highscore
-				gespeichert und in der <a href="ranking.php">Rangliste</a> eingetragen –
+				gespeichert und in der <a href="<?= $nov_url_ranking ?>">Rangliste</a> eingetragen –
 				so kannst du dich mit anderen Spielern messen. Ohne Anmeldung läuft das
 				Spiel genauso, der Score wird dann nur lokal gespeichert.
 			</p>
